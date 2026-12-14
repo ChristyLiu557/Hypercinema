@@ -1,5 +1,5 @@
 [Audio](#)
 
-[Stop Motion](./Stop%20Motion.md)
+[Stop Motion](./docs/assignments/Stop%20Motion.md)
 
-[The Door](./The%20Door.md)
+[The Door](./docs/assignments/The%20Door.md)

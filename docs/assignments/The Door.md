@@ -36,4 +36,12 @@ We matched the color across shots while keeping a visible difference between his
 
 After the first cut, everyone watched the film and shared their reactions. We went back through the transitions and adjusted the timing together. Working on such a short film made me pay attention to how much a single gesture could change the ending. Even before the audience reads the question, the time it takes him to reach for the note tells them how much it matters.
 
-[Other assignments](./Other%20assignments.md) · [Course home](./README.md)
+![Reviewing footage on laptops during editing](../../images/the-door/editing.jpg)
+
+![Setting up the camera on its tripod](../../images/the-door/camera.jpg)
+
+![Filming the opening scene in the workshop](../../images/the-door/shooting.jpg)
+
+![Nine storyboard panels for The Door](../../images/the-door/storyboard.png)
+
+[Other assignments](../../Other%20assignments.md) · [Course home](../../README.md)

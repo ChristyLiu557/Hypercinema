@@ -26,6 +26,6 @@ I like that the flicker made the washing machine feel a little more threatening,
 
 [**▶ Watch the finished film · 1 min 9 sec**](https://christyliu557.github.io/Hypercinema/stop-motion.html)
 
-[![Watch the short film. A single black sock lies on a wooden shelf.](./docs/sock.jpg)](https://christyliu557.github.io/Hypercinema/stop-motion.html)
+[![Watch the short film. A single black sock lies on a wooden shelf.](../sock.jpg)](https://christyliu557.github.io/Hypercinema/stop-motion.html)
 
-[Other assignments](./Other%20assignments.md) · [Course home](./README.md)
+[Other assignments](../../Other%20assignments.md) · [Course home](../../README.md)
