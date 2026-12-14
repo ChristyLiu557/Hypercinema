@@ -27,4 +27,12 @@ After you’ve visited all three rooms, you’re back in the apartment at the be
 
 *One day, someone else might open this mailbox and find my name.*
 
+## Full Project Walkthrough
+
+In this recording, I pick up the keys, open the mail, and explore all three versions of the apartment. At the end, I write about the people I imagined living there.
+
+[**▶ Watch the full walkthrough · 6 min 39 sec**](https://christyliu557.github.io/Hypercinema/)
+
+[![Watch the walkthrough. A letter, a concert postcard, and a storybook float in the empty apartment.](./docs/the-room-that-remembers.jpg)](https://christyliu557.github.io/Hypercinema/)
+
 [Back to Hypercinema](./README.md)
